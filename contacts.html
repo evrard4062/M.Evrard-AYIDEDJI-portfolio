@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Portfolio de Evrard M. AYIDEDJI</title>
+    <link rel="stylesheet" href="styles1.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <script src="Main.js" defer></script>
+</head>
+<body>
+   <header>
+        <div class="navbar">
+        <h1 class="logo" a href="index.html">Port<span> folio</span></h1>
+        <nav> 
+          <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="liens"> 
+                    <span class="burger-line"></span>
+                    <span class="burger-line"></span>
+                    <span class="burger-line"></span>
+         </button>
+        </nav>
+                <ul class="liens" id="liens">
+                    <li><a href="index.html" >Accueil</a></li>
+                    <li><a href="Compétences.html" >Compétences</a></li>
+                    <li><a href="Projets.html" >Projets</a></li>
+                    <li><a href="Education.html" >Education</a></li>
+                    <li><a href="contacts.html"class="active" >Contacts</a></li>
+                </ul>
+        </div>
+    </header>  
+    <main>
+       <div class="leger-titre"> 
+                    <div class="badge">Disponible pour de nouveaux projets</div>
+    <h1>Prenons <span>contact</span></h1>
+    <p class="subtitle">Une question, un projet ou juste envie d'échanger ? Je vous réponds sous 24 h.</p>
+       </div>
+
+
+
+  <!-- GRID -->
+  <div class="grid">
+
+    <!-- LEFT: INFO -->
+    <div class="info">
+      <p class="info-title">Mes coordonnées</p>
+
+      <div class="info-item">
+        <div class="info-icon"><i class="fa-solid fa-envelope"> </i></div>
+        <div>
+          <div class="info-label">Email</div>
+          <div class="info-value">evrardmahunaayidedji@gmail.com</div>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <div class="info-icon"><i class="fa-solid fa-phone"> </i></div>
+        <div>
+          <div class="info-label">Téléphone</div>
+          <div class="info-value">+229 0142470679</div>
+          <div class="info-value">+229 0140620153</div>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <div class="info-icon"><i class="fa-solidfa-localisation-dot"></i></div>
+        <div>
+          <div class="info-label">Localisation</div>
+          <div class="info-value">Cotonou, Benin </div>
+        </div>
+      </div>
+
+      <hr class="divider"/>
+
+      <p class="socials-label">Retrouvez-moi sur</p>
+      <div class="socials">
+        <a href="#" class="social-btn" title="LinkedIn"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" class="social-btn" title="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="#" class="social-btn" title="Twitter/X"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#" class="social-btn" title="Dribbble"><i class="fa-brands fa-facebook"></i></a>
+      </div>
+
+      <div class="avail">
+         <span class="avail-dot"></span>
+        Disponible pour des missions freelance 
+      </div>
+    </div>
+                 <section class="contact-fullscreen">
+  <form action="https://formspree.io/f/xvzbwqvg" method="POST" id="contact-form">
+    <input type="text" name="_gotcha" style="display:none">
+    <h2 class="h2">Envoyez moi un message</h2>
+
+    <input 
+      type="text" 
+      name="name" 
+      placeholder="Votre nom"
+      pattern="^[A-Za-zÀ-ÿ\s'-]{2,50}$"
+      title="Nom valide uniquement (2 à 50 lettres)"
+      required>
+
+    <input 
+      type="email" 
+      name="email" 
+      placeholder="Votre email"
+      required>
+
+    <textarea 
+      name="message" 
+      placeholder="Ecrivez votre message en détail..."
+      minlength="10"
+      maxlength="500"
+      required></textarea>
+
+    <button type="submit">Envoyer le message</button>
+  </form>
+</section>
+
+        </section>
+    </main>
+
+    <!-- footer -->
+    <footer class="footer">
+        <div class="footer-conteiner">
+            <h2 class="footer-title">AYIDEDJI M.Evrard étudiant en licence de mathématiques et passionné de nouvelles technologies </h2>
+            <div class="footer-links">
+                <a href="Accueil.html" >Accueil</a>
+                <a href="Compétences.html" >Compétences</a>
+                <a href="Projets.html" >Projets</a>
+                <a href="Education.html" >Education</a>
+                <a href="Contacts.html" >Contacts</a> 
+            </div>
+            <div class="footer-socials">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p class="footer-copy"> &copy;2026 - Tous droits réservés AYIDEDJI M.Evrard </p>
+        </div> 
+    </footer>
+         <script> 
+    const burger = document.getElementById('burger');
+const liens = document.getElementById('liens');
+
+burger.addEventListener('click',()=>{ 
+  const isOpen = burger.classList.toggle('open');
+  liens.classList.toggle('open',isOpen);
+  burger.setAttribute('aria-expanded',isOpen);
+  document.body.style.overflow = isOpen ? 'hiden':'';
+})
+
+Liens.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click',() => { 
+    burger.classList.remove('open');
+    Liens.classList.remove('open');
+    burger.setAttribute('aria-expanded',false);
+    document.body.style.overflow = '';
+  })
+  
+});
+   </script>
+    </body>
+    </html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Portfolio de Evrard M. AYIDEDJI</title>
+    <link rel="stylesheet" href="styles1.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <script src="Main.js" defer></script>
+</head>
+<body>
+  <header>
+        <div class="navbar">
+        <h1 class="logo" a href="index.html">Port<span> folio</span></h1>
+        <nav> 
+          <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="liens"> 
+                    <span class="burger-line"></span>
+                    <span class="burger-line"></span>
+                    <span class="burger-line"></span>
+         </button>
+        </nav>
+                <ul class="liens" id="liens">
+                    <li><a href="index.html" >Accueil</a></li>
+                    <li><a href="Compétences.html" class="active">Compétences</a></li>
+                    <li><a href="Projets.html" >Projets</a></li>
+                    <li><a href="Education.html" >Education</a></li>
+                    <li><a href="contacts.html" >Contacts</a></li>
+                </ul>
+        </div>
+    </header> 
+    <main>
+        <div class="conteiner"> 
+     <div class="page-header" >  
+    <h4>Mes domaines de <span>compétences</span></h4>
+    <p>Un aperçu des technologies et savoirs que je maîtrise et continue d'approfondir.</p>
+    </div>
+    <div class="content"> 
+           <!-- Développement Web -->
+        <div class="carte">
+      <div class="carte-head">
+        <div class="carte-icon"><i class="fa-brands fa-html5"></i></div>
+        <div class="carte-icon"><i class="fa-brands fa-css3-alt"></i></div>
+        <div class="carte-icon"><i class="fa-brands fa-js"></i></div>
+        <div class="carte-title">Développement Web</div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-label"><span class="skill-name">HTML5</span><span class="skill-pct">80%</span></div>
+        <div class="bar-track"><div class="bar-fill" data-pct="80"></div></div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-label"><span class="skill-name">CSS3</span><span class="skill-pct">75%</span></div>
+        <div class="bar-track"><div class="bar-fill" data-pct="75"></div></div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-label"><span class="skill-name">JavaScript</span><span class="skill-pct">20%</span></div>
+        <div class="bar-track"><div class="bar-fill orange" data-pct="20"></div></div>
+      </div>
+    </div>
+
+    <!-- Outils informatiques -->
+    <div class="carte">
+      <div class="carte-head">
+        <div class="carte-icon"><i class="fas fa-laptop"></i></div>
+        <div class="carte-title">Maîtrise de l'outil informatique</div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-label"><span class="skill-name"> Microsoft Word</span><span class="skill-pct">90%</span></div>
+        <div class="bar-track"><div class="bar-fill green" data-pct="90"></div></div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-label"><span class="skill-name">Microsoft Excel</span><span class="skill-pct">80%</span></div>
+        <div class="bar-track"><div class="bar-fill green" data-pct="80"></div></div>
+      </div>
+    
+    </div>
+
+    <!-- Cours à domicile -->
+    <div class="carte">
+      <div class="carte-head">
+        <div class="carte-icon"><i class="fa-solid fa-square-root-variable"></i></div>
+        <div class="carte-title">Cours à domicile</div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-label"><span class="skill-name">Mathématiques</span><span class="skill-pct">85%</span></div>
+        <div class="bar-track"><div class="bar-fill" data-pct="85"></div></div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-label"><span class="skill-name">Sciences physique</span><span class="skill-pct">80%</span></div>
+        <div class="bar-track"><div class="bar-fill" data-pct="80"></div></div>
+      </div>
+    </div>
+
+    <!-- Programmation -->
+    <div class="carte">
+      <div class="carte-head">
+        <div class="carte-icon"><i class="fa-brands fa-c"></i></div>
+        <div class="carte-icon"><i class="fa-brands fa-python"></i></div>
+        <div class="carte-title">Programmation</div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-label"><span class="skill-name">Langage C</span><span class="skill-pct">55%</span></div>
+        <div class="bar-track"><div class="bar-fill" data-pct="55"></div></div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-label"><span class="skill-name">Python</span><span class="skill-pct">35%</span></div>
+        <div class="bar-track"><div class="bar-fill" data-pct="35"></div></div>
+      </div>
+    </div>
+    </div>
+     </div>
+
+
+     <script> 
+    const fills = document.querySelectorAll('.bar-fill');
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          const el = e.target;
+          setTimeout(() => {
+            el.style.width = el.dataset.pct + '%';
+            el.classList.add('done');
+          }, 250);
+          obs.unobserve(el);
+        }
+      });
+    }, { threshold: 0.4 });
+    fills.forEach(f => obs.observe(f));
+     </script>
+
+    
+    </main>
+
+
+    
+        <!-- footer -->
+        <footer class="footer">
+        <div class="footer-conteiner">
+            <h2 class="footer-title">AYIDEDJI M.Evrard étudiant en licence de mathématiques passionné de nouvelles technologies </h2>
+            <div class="footer-links">
+                <a href="Accueil.html" >Accueil</a>
+                <a href="Compétences.html" >Compétences</a>
+                <a href="Projets.html" >Projets</a>
+                <a href="Education.html" >Education</a>
+                <a href="Contacts.html" >Contacts</a> 
+            </div>
+            <div class="footer-socials">
+                <a href="#"> <i class="fab fa-whatsApp"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a> 
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p class="footer-copy"> &copy;2026 - Tous droits réservés AYIDEDJI M.Evrard </p>
+        </div> 
+    </footer>
+        
+    </body>
+       <script> 
+    const burger = document.getElementById('burger');
+const liens = document.getElementById('liens');
+
+burger.addEventListener('click',()=>{ 
+  const isOpen = burger.classList.toggle('open');
+  liens.classList.toggle('open',isOpen);
+  burger.setAttribute('aria-expanded',isOpen);
+  document.body.style.overflow = isOpen ? 'hiden':'';
+})
+
+Liens.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click',() => { 
+    burger.classList.remove('open');
+    Liens.classList.remove('open');
+    burger.setAttribute('aria-expanded',false);
+    document.body.style.overflow = '';
+  })
+  
+});
+   </script>
+    </html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Portfolio de Evrard M. AYIDEDJI</title>
+    <link rel="stylesheet" href="styles1.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <script src="Main.js" defer></script>
+</head>
+<body>
+  <header>
+        <div class="navbar">
+        <h1 class="logo" a href="index.html">Port<span> folio</span></h1>
+        <nav> 
+          <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="liens"> 
+                    <span class="burger-line"></span>
+                    <span class="burger-line"></span>
+                    <span class="burger-line"></span>
+         </button>
+        </nav>
+                <ul class="liens" id="liens">
+                    <li><a href="index.html" >Accueil</a></li>
+                    <li><a href="Compétences.html" >Compétences</a></li>
+                    <li><a href="Projets.html" class="active">Projets</a></li>
+                    <li><a href="Education.html" >Education</a></li>
+                    <li><a href="contacts.html" >Contacts</a></li>
+                </ul>
+        </div>
+    </header> 
+    <main>
+       <section class="Goals">
+  <h1 class="fade-in">Construire,<br><em>apprendre,</em><br>évoluer.</h1>
+  <p class="Goals-desc fade-in">
+    Chaque objectif est une étape structurée vers une vision claire. 
+    Voici la trajectoire que je me suis tracée, avec détermination et méthode.
+  </p>
+</section>
+<section class="section">
+  <div class="goal-card fade-in">
+    <div class="goal-tag">
+      <span class="dot"></span>
+      Licence en MIA · Maths Informatique et Applications
+    </div>
+    <p>
+      Obtenir ma licence avec une <strong>bonne moyenne</strong> pour intégrer un master en informatique 
+      spécialisé en sécurité informatique. Ce socle académique renforcera mes compétences 
+      et apportera une valeur ajoutée significative à mon parcours.
+    </p>
+  </div>
+   <div class="dual-goals">
+    <div class="goal-mini fade-in" data-num="01">
+      <div class="goal-mini-icon cyan"><i class="fa-solid fa-laptop-code"></i></div>
+      <h3>Développeur Web Senior de Haut Niveau</h3>
+      <p>
+        Concevoir des architectures robustes et élégantes, 
+        capables de répondre aux défis techniques les plus complexes 
+        avec précision et créativité.
+      </p>
+    </div>
+     
+    <div class="goal-mini fade-in" data-num="02">
+      <div class="goal-mini-icon green"><i class="fas fa-shield"></i></div>
+      <h3>Ingénieur en Sécurité Informatique Reconnu</h3>
+      <p>
+        M'affirmer comme un expert garant de systèmes fiables 
+        et résilients, en anticipant les menaces et en construisant 
+        des défenses solides.
+      </p>
+    </div>
+  </div>
+</section>
+<div class="statement">
+  <div class="statement-inner fade-in">
+    <div class="statement-bar"></div>
+    <p class="statement-text">
+      Ce double défi stimulant, je l'aborde avec <strong>détermination</strong>, 
+      méthode et la rigueur que toute ambition sérieuse exige. 
+    </p>
+  </div>
+</div>
+    </main>
+<!-- footer -->
+    <footer class="footer">
+        <div class="footer-conteiner">
+            <h2 class="footer-title">AYIDEDJI M.Evrard étudiant en licence de mathématiques passionné par les nouvelles technologies </h2>
+            <div class="footer-links">
+                <a href="Accueil.html" >Accueil</a>
+                <a href="Compétences.html" >Compétences</a>
+                <a href="Projets.html" >Projets</a>
+                <a href="Education.html" >Education</a>
+                <a href="Contacts.html" >Contacts</a> 
+            </div>
+            <div class="footer-socials">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p class="footer-copy"> &copy;2026 - Tous droits réservés AYIDEDJI M.Evrard </p>
+        </div> 
+    </footer>
+      <script> 
+    const burger = document.getElementById('burger');
+const liens = document.getElementById('liens');
+
+burger.addEventListener('click',()=>{ 
+  const isOpen = burger.classList.toggle('open');
+  liens.classList.toggle('open',isOpen);
+  burger.setAttribute('aria-expanded',isOpen);
+  document.body.style.overflow = isOpen ? 'hiden':'';
+})
+
+Liens.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click',() => { 
+    burger.classList.remove('open');
+    Liens.classList.remove('open');
+    burger.setAttribute('aria-expanded',false);
+    document.body.style.overflow = '';
+  })
+  
+});
+   </script>
+</body>
+</html>
